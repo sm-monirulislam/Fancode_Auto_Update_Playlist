@@ -2,8 +2,16 @@
 #=================================
 # Developed by: Monirul Islam
 # Telegram group : https://t.me/sm_iptv_bd
-# Last Updated: 03:55:46 AM 05-12-2026 (BD Time)
-# Live Match : 1
+# Last Updated: 09:21:52 AM 05-12-2026 (BD Time)
+# Live Match : 5
 #=================================
-#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4250020_52993_SHF_WHU_fc-web.jpg" group-title="Football",Sheffield United F.c. Vs West Ham United
-https://fancode.sm-monirul-islam-rs.workers.dev/4250020/index.m3u8
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251176_53172_UAE_JSY_FC-App.png" group-title="Cricket",Jersey Vs United Arab Emirates
+https://fancode.sm-monirul-islam-rs.workers.dev/4251176/index.m3u8
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251177_53172_KUW_CAN_FC-App.png" group-title="Cricket",Canada Vs Kuwait
+https://fancode.sm-monirul-islam-rs.workers.dev/4251177/index.m3u8
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249677_53087_NSW_WAU_FC-WEB.jpg" group-title="Cricket",New South Wales Vs Western Australia
+https://fancode.sm-monirul-islam-rs.workers.dev/4249677/index.m3u8
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249678_53087_VCT_QUN_FC-WEB.jpg" group-title="Cricket",Victoria Vs Queensland
+https://fancode.sm-monirul-islam-rs.workers.dev/4249678/index.m3u8
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249679_53087_SAU_TAS_FC-WEB.jpg" group-title="Cricket",South Australia Vs Tasmania
+https://fancode.sm-monirul-islam-rs.workers.dev/4249679/index.m3u8
