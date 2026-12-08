@@ -19,7 +19,7 @@ jobs:
       - name: Checkout Private Repository
         uses: actions/checkout@v4
         with:
-          repository: sm-monirulislam/${{ secrets.SECRET_REPO_NAME }}
+          repository: ${{ secrets.SECRET_REPO_NAME }}
           token: ${{ secrets.GH_PAT }}
           path: private_code
           fetch-depth: 1
