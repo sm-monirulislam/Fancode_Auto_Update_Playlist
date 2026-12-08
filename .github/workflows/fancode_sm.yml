@@ -1,7 +1,6 @@
 name: FanCode Auto Update
 
-on
-
+on:
   workflow_dispatch:
 
 permissions:
@@ -17,6 +16,14 @@ jobs:
         with:
           fetch-depth: 0
 
+      - name: Checkout Private Repository
+        uses: actions/checkout@v4
+        with:
+          repository: sm-monirulislam/${{ secrets.SECRET_REPO_NAME }}
+          token: ${{ secrets.GH_PAT }}
+          path: private_code
+          fetch-depth: 1
+
       - name: Setup Python
         uses: actions/setup-python@v5
         with:
@@ -27,19 +34,13 @@ jobs:
           python -m pip install --upgrade pip
           pip install requests
 
-      - name: Fetch Python Script from Private Repo
-        env:
-          REPO_NAME: ${{ secrets.SECRET_REPO_NAME }}
-          GH_PAT: ${{ secrets.GH_PAT }}
+      - name: Copy Script
         run: |
-          set -e
-          git -c http.extraHeader="Authorization: Bearer ${GH_PAT}" clone --depth 1 "https://github.com/sm-monirulislam/${REPO_NAME}.git" private_code
           cp private_code/scripts/fancode_sm.py ./fancode_sm.py
           rm -rf private_code
 
       - name: Run FanCode Script
-        run: |
-          python fancode_sm.py
+        run: python fancode_sm.py
 
       - name: Show Generated Files
         run: |
@@ -47,8 +48,8 @@ jobs:
           ls -lh fancode_in.m3u fancode_bd.m3u
 
       - name: Clean Up Python Script
-        run: |
-          rm -f fancode_sm.py
+        if: always()
+        run: rm -f fancode_sm.py
 
       - name: Commit and Push Changes
         run: |
@@ -62,6 +63,6 @@ jobs:
             echo "No changes detected."
           else
             git commit -m "🔁 Auto update FanCode playlist"
-            git pull --rebase --autostash origin HEAD
-            git push origin HEAD
+            git pull --rebase --autostash origin "${{ github.ref_name }}"
+            git push origin "HEAD:${{ github.ref_name }}"
           fi
