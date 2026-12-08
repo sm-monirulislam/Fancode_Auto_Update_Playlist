@@ -1,17 +1,10 @@
 #EXTM3U
 #=================================
+# Playlist name : Fancode BD Playlist
 # Developed by: Monirul Islam
 # Telegram group : https://t.me/sm_iptv_bd
-# Last Updated: 09:21:52 AM 05-12-2026 (BD Time)
-# Live Match : 5
+# Last Updated: 08:33:20 PM 08-12-2026 (BD Time)
+# All channel : 1
 #=================================
-#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251176_53172_UAE_JSY_FC-App.png" group-title="Cricket",Jersey Vs United Arab Emirates
-https://fancode.sm-monirul-islam-rs.workers.dev/4251176/index.m3u8
-#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251177_53172_KUW_CAN_FC-App.png" group-title="Cricket",Canada Vs Kuwait
-https://fancode.sm-monirul-islam-rs.workers.dev/4251177/index.m3u8
-#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249677_53087_NSW_WAU_FC-WEB.jpg" group-title="Cricket",New South Wales Vs Western Australia
-https://fancode.sm-monirul-islam-rs.workers.dev/4249677/index.m3u8
-#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249678_53087_VCT_QUN_FC-WEB.jpg" group-title="Cricket",Victoria Vs Queensland
-https://fancode.sm-monirul-islam-rs.workers.dev/4249678/index.m3u8
-#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249679_53087_SAU_TAS_FC-WEB.jpg" group-title="Cricket",South Australia Vs Tasmania
-https://fancode.sm-monirul-islam-rs.workers.dev/4249679/index.m3u8
+#EXTINF:-1 tvg-id="4251071" tvg-name="Dubai Capitals Vs Sharjah Warriorz" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251071_53162_DC_SW_FC-APP.jpg" tvg-language="English" group-title="Cricket",ENG | Dubai Capitals Vs Sharjah Warriorz
+https://bd-mc-vod.fancode.com/mumbai/4251071_english_hls_baa49ca01799544_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
