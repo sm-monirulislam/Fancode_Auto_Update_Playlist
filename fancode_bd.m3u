@@ -3,12 +3,10 @@
 # Playlist name : Fancode BD Playlist
 # Developed by: Monirul Islam
 # Telegram group : https://t.me/sm_iptv_bd
-# Last Updated: 04:30:46 PM 01-01-2027 (BD Time)
-# All channel : 3
+# Last Updated: 05:00:44 PM 01-01-2027 (BD Time)
+# All channel : 2
 #=================================
 #EXTINF:-1 tvg-id="4251286" tvg-name="Hobart Hurricanes Vs Brisbane Heat" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251286_53175_HEA_HUR_fc-app_1797426127823.jpg" tvg-language="English" group-title="Cricket",ENG | Hobart Hurricanes Vs Brisbane Heat
 https://bd-mc-vod.fancode.com/mumbai/4251286_english_hls_d4bca2c25175540_7ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 #EXTINF:-1 tvg-id="4251698" tvg-name="Citizens Bank Vs Walton" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251698_53196_CIB_WAL_fc-App.jpg" tvg-language="English" group-title="Cricket",ENG | Citizens Bank Vs Walton
 https://bd-mc-vod.fancode.com/mumbai/4251698_english_hls_23cdd4f5e571809_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
-#EXTINF:-1 tvg-id="4249888" tvg-name="Western Sydney Wanderers Vs Macarthur" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249888_53101_SYW_MAC_fc-Web_1792223292310.jpg" tvg-language="English" group-title="Football",ENG | Western Sydney Wanderers Vs Macarthur
-https://bd-mc-vod.fancode.com/mumbai/4249888_english_hls_385ce4217062855_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
